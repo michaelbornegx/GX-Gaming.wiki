@@ -1,0 +1,29 @@
+__NOTOC__
+Welcome to the official Pavlov VR Wiki. You'll find topics about the game itself or about creating Custom maps for Pavlov. <br />
+<br />
+Pavlov is a FPS game made for VR. The currently supported HMD's are the HTC Vive [[File:vive-icon.png|16px]] and the Oculus Rift [[File:Oculus-icon.png|16px]] (which the latter is not yet ''officially'' supported) <br />
+Custom maps can be downloaded directly through the [https://steamcommunity.com/app/555160/workshop/ Pavlov Steam Workshop]
+
+{| cellspacing="0" style="border:0px;"
+|- valign="top"
+| style="width:60%;padding-right:1.5em"|
+
+== Pavlov VR Game ==
+{{Template:Capsule-game}}
+This section contains information about the game itself. Such as weapons, default gamemodes, default maps and controls. <br />
+
+== Custom Map Editor and Steam Workshop ==
+{{Template:Capsule-editor}}
+Technical information and knowledgebase for creating custom maps with Unreal Engine 4 and the Pavlov Workshop tools. <br />
+This section also contains a helpful tutorial on how to set up the Workshop tools to create our own map. <br />
+
+| style="width:40%"|
+== Pavlov on the Steam Store ==
+{{steam-widget}}
+
+== Pavlov Community ==
+{{discord-widget}}
+<br />
+{{reddit-banner}}
+
+|}
